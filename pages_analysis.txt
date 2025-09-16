@@ -1,0 +1,166 @@
+Análisis de las Páginas Web del Proyecto: futuristic-saas-website
+
+Este documento detalla el contenido y propósito de cada página del sitio web, diseñado para ser utilizado por una IA de ventas para entender la oferta comercial y asistir en la generación de leads y comunicación con clientes.
+
+---
+
+### **1. Página Principal (/)**
+
+*   **Ruta**: `/`
+*   **Propósito General**: Es la página de bienvenida y el principal punto de entrada. Su objetivo es captar la atención del visitante, presentar la propuesta de valor central de CODE2BAI y dirigirlo hacia las soluciones específicas que ofrece.
+*   **Título Principal**: "CODE2BAI te ayuda a ganar tiempo, recursos, dinero".
+*   **Propuesta de Valor**: Ahorrar tiempo y dinero a través de soluciones inteligentes, abarcando desde la creación de sitios web que convierten hasta la implementación de agentes de IA que automatizan tareas. El enfoque es el crecimiento del negocio del cliente.
+*   **Servicios Destacados**:
+    *   **Páginas Web a Medida**: Creación de sitios web optimizados para el éxito.
+    *   **Agentes de IA**: Equipos de ventas y marketing digital que operan 24/7.
+    *   **Automatización**: Uso de IA para automatizar procesos y dominar el mercado.
+*   **Llamadas a la Acción (CTAs)**:
+    *   **Principal**: "Comenzar Ahora" - Ofrece una prueba gratuita de 2 semanas.
+    *   **Secundaria**: "Ver Demo" - Para clientes que desean una demostración de los servicios.
+*   **Anuncio Especial**: Sección "Próximamente" que anuncia una futura aplicación de IA para asistentes de ingeniería y gestión de obra, lo que indica innovación continua y expansión a nuevos mercados (construcción).
+
+---
+
+### **2. Agentes de IA (/agentes-ia)**
+
+*   **Ruta**: `/agentes-ia`
+*   **Propósito General**: Educar al cliente sobre el poder y la versatilidad de los Agentes de IA, posicionándolos como una fuerza de trabajo digital.
+*   **Título Principal**: "Agentes de IA: Tu Equipo de Ventas y Marketing Digital".
+*   **Propuesta de Valor**: Ofrecer agentes inteligentes que trabajan 24/7 para interactuar con clientes y crear contenido de alta calidad de forma automática.
+*   **Servicios Detallados**:
+    *   **Agentes de Ventas IA**:
+        *   **Funciones**: Atención al cliente 24/7, calificación de leads, ventas automatizadas, seguimiento inteligente.
+        *   **CTA**: "Quiero el Agente de Ventas".
+    *   **Agentes de Contenido IA**:
+        *   **Funciones**: Generación de ideas, creación de artículos de blog (SEO), posts para redes sociales, ayuda en el desarrollo de productos.
+        *   **CTA**: "Quiero el Agente de Contenido".
+*   **Beneficios Clave**:
+    *   Disponibilidad 24/7 (no perder oportunidades).
+    *   Escalabilidad infinita (atender a miles de clientes simultáneamente).
+    *   Precisión perfecta (respuestas consistentes y personalizadas).
+*   **CTA Principal de la Página**: "Comenzar con IA".
+
+---
+
+### **3. Automatización (/automatizacion)**
+
+*   **Ruta**: `/automatizacion`
+*   **Propósito General**: Presentar la automatización como una solución para liberar tiempo y optimizar procesos complejos.
+*   **Título Principal**: "Automatiza, Crece y Domina tu Mercado".
+*   **Propuesta de Valor**: Permitir que los clientes se enfoquen en el crecimiento de su negocio mientras la IA maneja tareas repetitivas y complejas.
+*   **Servicios de Automatización**:
+    *   Automatización de Emails.
+    *   Gestión de Agendas.
+    *   Reportes y Análisis.
+    *   Procesamiento de Documentos.
+*   **Metodología**: Proceso de 3 pasos: Análisis, Implementación y Optimización.
+*   **Resultados Cuantificables (Prueba Social)**:
+    *   Ahorro de hasta 40 horas semanales.
+    *   95% de reducción en errores.
+    *   300% de aumento en productividad.
+*   **CTA Principal**: "Automatizar Ahora".
+
+---
+
+### **4. Características (/caracteristicas)**
+
+*   **Ruta**: `/caracteristicas`
+*   **Propósito General**: Establecer la superioridad técnica y la robustez de la plataforma, dirigido a un público que valora los detalles técnicos.
+*   **Título Principal**: "Tecnología de Vanguardia".
+*   **Propuesta de Valor**: Demostrar que los agentes de IA están construidos con la tecnología más avanzada para maximizar eficiencia, seguridad y escalabilidad.
+*   **Listado de Características Clave**:
+    *   IA Conversacional Avanzada (entiende contexto y emociones).
+    *   Integración Sencilla (conecta con herramientas existentes).
+    *   Análisis en Tiempo Real.
+    *   Seguridad Empresarial (encriptación).
+    *   Comunicación Multicanal (WhatsApp, web, email, etc.).
+    *   Personalización Total.
+*   **Especificaciones Técnicas (Prueba de Rendimiento)**:
+    *   **Uptime**: 99.9%.
+    *   **Latencia**: <200ms.
+    *   **Idiomas**: 50+.
+    *   **Escalabilidad**: Infinita.
+
+---
+
+### **5. Páginas Web (/paginas-web)**
+
+*   **Ruta**: `/paginas-web`
+*   **Propósito General**: Vender el servicio de desarrollo web, diferenciándolo por la integración de IA.
+*   **Título Principal**: "Páginas Web potenciadas con Inteligencia Artificial que Cautivan y Convierten".
+*   **Propuesta de Valor**: No solo crear páginas web, sino "experiencias con IA" que convierten visitas en clientes.
+*   **Herramienta Interactiva**:
+    *   **Calculadora de Precios Anuales**: Una herramienta de venta clave que permite al usuario configurar su proyecto y ver el precio en tiempo real, aumentando la transparencia y la conversión.
+    *   **Opciones Configurables**:
+        *   **Complejidad**: Básico, Negocios, Profesional, Corporativo.
+        *   **Funcionalidades Adicionales**: Blog, Agente de IA, Tienda Online, Área de Miembros, Soporte, Logo, Creación de RR.SS., VPS con CRM y automatizaciones.
+*   **CTA Principal**: "Solicitar Cotización" (personalizada según la configuración del usuario).
+
+---
+
+### **6. Precios (/precios)**
+
+*   **Ruta**: `/precios`
+*   **Propósito General**: Presentar de forma clara y directa los planes de precios para los servicios de IA.
+*   **Título Principal**: "Elige el Plan Perfecto para tu Negocio".
+*   **Propuesta de Valor**: Planes flexibles y sin compromisos a largo plazo.
+*   **Planes de Suscripción Mensual**:
+    *   **Básico**: $299/mes.
+    *   **Profesional**: $599/mes (marcado como "Más Popular").
+    *   **Empresarial**: $1299/mes.
+*   **Oferta Adicional**: Soluciones a medida para necesidades específicas.
+*   **Preguntas Frecuentes (FAQ)**: Aborda objeciones comunes como cambios de plan, pruebas gratuitas (ofrecen 7 días) y qué incluye el soporte.
+*   **CTAs**: "Comenzar Ahora", "Seleccionar Plan", "Solicitar Cotización Personalizada".
+
+---
+
+### **7. Sobre Nosotros (/sobre-nosotros)**
+
+*   **Ruta**: `/sobre-nosotros`
+*   **Propósito General**: Construir confianza y conectar con el cliente a un nivel más personal, mostrando la misión, visión y valores de la empresa.
+*   **Título Principal**: "Conexión, Optmización, Desarrollo y Escalabilidad para Negocios IA".
+*   **Declaraciones Clave**:
+    *   **Misión**: Democratizar el acceso a tecnologías de IA.
+    *   **Visión**: Ser la empresa líder mundial en soluciones de IA empresarial.
+*   **Valores**: Innovación, Colaboración, Excelencia, Impacto Global.
+*   **Prueba Social (Estadísticas)**: 3+ proyectos completados, 100% satisfacción del cliente, 10,000+ personas satisfechas.
+*   **Filosofía**: Se posicionan como "socios estratégicos", no solo proveedores.
+*   **CTAs**: "Comenzar Ahora", "Agendar Consulta".
+
+---
+
+### **8. Soluciones IA (/soluciones-ia)**
+
+*   **Ruta**: `/soluciones-ia`
+*   **Propósito General**: Mostrar un catálogo completo de todas las capacidades de IA, presentando un "ecosistema" de soluciones.
+*   **Título Principal**: "El Futuro de la Productividad Empresarial".
+*   **Propuesta de Valor**: Ofrecer un conjunto de soluciones de IA que se integran para revolucionar cada aspecto de un negocio.
+*   **Catálogo de Soluciones**:
+    *   Creación de Contenido (blogs, redes sociales).
+    *   Videos con IA.
+    *   Fotos y Diseños IA.
+    *   Avatares Virtuales.
+    *   Voces Realistas IA.
+    *   Automatización de Tareas.
+    *   Informes Avanzados IA.
+    *   Gestión de Correos IA.
+    *   Presentaciones Profesionales.
+*   **Beneficios del Ecosistema**: Flujos automatizados, aprendizaje continuo, métricas unificadas.
+*   **Resultados Cuantificables**: 85% de reducción en tiempo de creación, 300% de aumento en producción de contenido, 60% de ahorro en costos.
+*   **CTAs**: "Explorar Soluciones", "Agendar Demo Gratuita", "Ver Precios".
+
+---
+
+### **9. Contacto (/contacto)**
+
+*   **Ruta**: `/contacto`
+*   **Propósito General**: Facilitar la comunicación directa con la empresa.
+*   **Título Principal**: "Hablemos de tu Proyecto".
+*   **Propuesta de Valor**: Ofrecer ayuda para transformar negocios con tecnología de vanguardia.
+*   **Métodos de Contacto**:
+    *   Email (respuesta < 24h).
+    *   WhatsApp (respuesta inmediata).
+    *   Teléfono.
+*   **Formulario de Contacto**: Recopila nombre, email, empresa y mensaje.
+*   **Guía para el Cliente**: Aconseja qué información incluir en el mensaje para una respuesta más efectiva (descripción del negocio, objetivos, presupuesto, cronograma).
+*   **CTA Principal**: "Enviar Mensaje".
