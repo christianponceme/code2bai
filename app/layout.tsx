@@ -8,10 +8,19 @@ import { ChatBot } from "@/components/chat-bot"
 
 const inter = Inter({ subsets: ["latin"] })
 
+// Objeto de Metadata actualizado
 export const metadata: Metadata = {
   title: "Code2BAI - Construimos el futuro de tu negocio",
   description: "Soluciones inteligentes de IA y desarrollo web para impulsar tu crecimiento",
-    generator: 'chris.dev'
+  generator: 'chris.dev',
+  
+  // --- AÑADE ESTO ---
+  verification: {
+    other: {
+      'facebook-domain-verification': 'dgf8soitqrow68r0jgwh7z3qwm63ia8', // Tu código de verificación
+    },
+  },
+  // --- FIN DE LO AÑADIDO ---
 }
 
 export default function RootLayout({
